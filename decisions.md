@@ -17,11 +17,11 @@
 ## Q2. Honest Breakdown of AI Tool Usage & Manual Verification
 
 ### Where AI Tools Were Used
-1. **Accelerated Scaffolding & Boilerplate:** Used AI as a high-speed drafting partner to generate initial HTML wireframes, repetitive marketing copy (FAQ, edition comparisons), and large multi-dialect SQL/NoSQL data structures.
-2. **CSS Token & Asset Drafting:** Generating base CSS variable definitions, glassmorphism snippets, and raw SVG vector paths for database engine logos and ER diagram nodes.
-3. **Rapid Brainstorming:** Outlining realistic database scenarios (Postgres analytical queries, Mongo JSON aggregations, Redis key-value pairs) and execution plan structures.
+I used AI extensively throughout the design and development process. The core concept, creative direction, feature ideas, visual approach, and decisions about how I wanted to redesign DBeaver were my own.
+I used AI tools to help turn those ideas into a polished implementation — including generating and refining UI components, writing and improving code, exploring animations and interactions, optimizing responsive layouts, and iterating on visual details.
+In short, the product vision and design direction were mine, while AI was used as a development and design-assistance tool to accelerate execution and refinement.
 
-### The Honest Reality: What AI Got Wrong & What Had to Be Personally Fixed
+### What AI Got Wrong & What Had to Be Personally Fixed
 1. **State Desynchronization & DOM Glitches:**
    - *Problem:* AI-generated JavaScript handled individual feature snippets well in isolation, but failed at coordinated state management. Switching between databases left stale ER diagrams, mismatched tab indicators, and orphaned query execution timers.
    - *What was fixed:* Manually re-architected the state machine and DOM renderer to guarantee atomic updates across the active tab, editor content, results grid, query history stack, and ER visualizer.
