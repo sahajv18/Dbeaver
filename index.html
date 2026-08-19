@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Redesigned premium home page for DBeaver, the universal database client. Write queries, visualize schemas, and manage 80+ SQL, NoSQL, and Cloud databases." />
+    
+    <!-- Premium Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    
+    <title>DBeaver | The Universal Database Client for Modern Teams</title>
+  </head>
+  <body class="dark-theme">
+    <div id="app">
+      <!-- Header / Navigation -->
+      <nav class="navbar" id="navbar">
+        <div class="navbar-container">
+          <a href="#" class="nav-logo" aria-label="DBeaver Home">
+            <!-- Sleek Modern DBeaver Beaver Icon -->
+            <svg class="logo-svg" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="40" height="40" rx="10" fill="url(#logoGrad)" />
+              <path d="M11 25C11 19.4772 15.4772 15 21 15C26.5228 15 31 19.4772 31 25" stroke="white" stroke-width="2.5" stroke-linecap="round" />
+              <circle cx="16" cy="22" r="2" fill="white" />
+              <circle cx="26" cy="22" r="2" fill="white" />
+              <path d="M20 25C18 25 17.5 27 20 27C22.5 27 22 25 20 25Z" fill="white" />
+              <path d="M13 18C13 14 16 11 21 11" stroke="white" stroke-width="2" stroke-linecap="round" />
+              <!-- Hat ridge -->
+              <path d="M12 12L29 14" stroke="#FBBF24" stroke-width="3" stroke-linecap="round" />
+              <defs>
+                <linearGradient id="logoGrad" x1="0" y1="0" x2="40" y2="40" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#4F46E5" />
+                  <stop offset="1" stop-color="#2563EB" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <span class="logo-text">dbeaver<span class="logo-dot">.</span></span>
+          </a>
+
+          <div class="nav-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <div class="nav-links" id="nav-links">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#features" class="nav-link">Features</a>
+            <a href="#demo" class="nav-link">Interactive Client</a>
+            <a href="#pricing" class="nav-link">Editions</a>
+            <a href="#download" class="nav-link">Download</a>
+            
+            <div class="nav-actions">
+              <!-- Official Social Channels -->
+              <div class="nav-social-links" aria-label="Official Social Channels">
+                <!-- Twitter / X -->
+                <a href="https://twitter.com/dbeaver_news" target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="Follow DBeaver on X (Twitter)" aria-label="DBeaver Twitter / X">
+                  <svg viewBox="0 0 24 24" fill="currentColor" class="social-svg-icon">
+                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                  </svg>
+                </a>
+                <!-- Facebook -->
+                <a href="https://www.facebook.com/dbeaver.io" target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="Follow DBeaver on Facebook" aria-label="DBeaver Facebook">
+                  <svg viewBox="0 0 24 24" fill="currentColor" class="social-svg-icon">
+                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                  </svg>
+                </a>
+                <!-- GitHub -->
+                <a href="https://github.com/dbeaver/dbeaver" target="_blank" rel="noopener noreferrer" class="nav-social-btn" title="View DBeaver Repository on GitHub" aria-label="DBeaver GitHub">
+                  <svg viewBox="0 0 24 24" fill="currentColor" class="social-svg-icon">
+                    <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                  </svg>
+                </a>
+              </div>
+
+              <!-- Theme Toggle -->
+              <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+                <svg class="sun-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="12" cy="12" r="5" />
+                  <line x1="12" y1="1" x2="12" y2="3" />
+                  <line x1="12" y1="21" x2="12" y2="23" />
+                  <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+                  <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+                  <line x1="1" y1="12" x2="3" y2="12" />
+                  <line x1="21" y1="12" x2="23" y2="12" />
+                  <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+                  <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+                </svg>
+                <svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+                </svg>
+              </button>
+
+              <a href="#download" class="cta-btn cta-nav">Download Free</a>
+            </div>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Hero Section -->
+      <header class="hero-section" id="home">
+        <div class="hero-container">
+          <div class="hero-announcement fade-in">
+            <span class="announcement-pill">v24.1 Released</span>
+            <span class="announcement-text">Now supporting ClickHouse, DuckDB & Cloud Single Sign-On</span>
+          </div>
+
+          <h1 class="hero-title fade-in delay-1">
+            One client. Every database. <br>
+            <span class="text-gradient">Unified.</span>
+          </h1>
+
+          <p class="hero-subtitle fade-in delay-2">
+            The universal database manager trusted by millions of developers, DBAs, and data analysts. Connect to any database engine that has a JDBC driver — SQL, NoSQL, Cloud, and Big Data.
+          </p>
+
+          <div class="hero-actions fade-in delay-3">
+            <a href="#download" class="cta-btn cta-primary">Get DBeaver Community</a>
+            <a href="#pricing" class="cta-btn cta-secondary">Explore Pro Editions</a>
+          </div>
+
+          <!-- Real database support grid -->
+          <div class="hero-db-grid fade-in delay-4">
+            <span class="db-grid-label">Works out-of-the-box with:</span>
+            <div class="db-badges">
+              <span class="db-badge-item" data-db="postgres" title="PostgreSQL">
+                <svg viewBox="0 0 24 24" class="db-badge-icon" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1.29 14.29c-.39.39-1.02.39-1.41 0l-3.29-3.29c-.39-.39-.39-1.02 0-1.41l3.29-3.29c.39-.39 1.02-.39 1.41 0s.39 1.02 0 1.41L11.41 12l2.88 2.88c.38.39.38 1.03 0 1.41z"/>
+                </svg>
+                Postgres
+              </span>
+              <span class="db-badge-item" data-db="mysql" title="MySQL">
+                <svg viewBox="0 0 24 24" class="db-badge-icon" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4 11h-3v3c0 .55-.45 1-1 1s-1-.45-1-1v-3H8c-.55 0-1-.45-1-1s.45-1 1-1h3V8c0-.55.45-1 1-1s1 .45 1 1v3h3c.55 0 1 .45 1 1s-.45 1-1 1z"/>
+                </svg>
+                MySQL
+              </span>
+              <span class="db-badge-item" data-db="mongodb" title="MongoDB">
+                <svg viewBox="0 0 24 24" class="db-badge-icon" fill="currentColor">
+                  <path d="M17 11c.34-.07.65-.22.9-.46C19.78 8.65 19.96 5.3 19.97 4.97c.01-.27-.2-.5-.48-.48-.33.02-3.68.2-5.57 2.07-.24.25-.39.56-.46.9l-1 4.54-1-4.54c-.07-.34-.22-.65-.46-.9C9.51 4.69 6.16 4.51 5.83 4.49c-.27-.01-.5.2-.48.48.02.33.2 3.68 2.07 5.57.25.24.56.39.9.46l4.54 1-4.54 1c-.34.07-.65.22-.9.46C5.5 15.35 5.32 18.7 5.31 19.03c-.01.27.2.5.48.48.33-.02 3.68-.2 5.57-2.07.24-.25.39-.56.46-.9l1-4.54 1 4.54c.07.34.22.65.46.9 1.89 1.88 5.24 2.06 5.57 2.07.27.01.5-.2.48-.48-.02-.33-.2-3.68-2.07-5.57-.25-.24-.56-.39-.9-.46l-4.54-1 4.54-1z"/>
+                </svg>
+                MongoDB
+              </span>
+              <span class="db-badge-item" data-db="redis" title="Redis">
+                <svg viewBox="0 0 24 24" class="db-badge-icon" fill="currentColor">
+                  <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-2 10H7v-2h10v2z"/>
+                </svg>
+                Redis
+              </span>
+              <span class="db-badge-item" data-db="sqlite" title="SQLite">
+                <svg viewBox="0 0 24 24" class="db-badge-icon" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/>
+                </svg>
+                SQLite
+              </span>
+              <span class="db-badge-item" data-db="oracle" title="Oracle">
+                <svg viewBox="0 0 24 24" class="db-badge-icon" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 14h-2v-2h2v2zm0-4h-2V7h2v5z"/>
+                </svg>
+                Oracle
+              </span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- About Section -->
+      <section id="about" class="about-section">
+        <div class="section-container">
+          <div class="section-header fade-up-scroll">
+            <span class="section-badge">About DBeaver</span>
+            <h2 class="section-title">Built for Engineers, DBAs & Modern Data Teams</h2>
+            <p class="section-subtitle">DBeaver empowers millions of developers worldwide to query, visualize, and administer databases with total speed, reliability, and security.</p>
+          </div>
+
+          <div class="about-grid">
+            <!-- Pillar 1 -->
+            <div class="about-card fade-up-scroll">
+              <div class="about-icon-box indigo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M4 7c0-1.657 3.582-3 8-3s8 1.343 8 3v10c0 1.657-3.582 3-8 3s-8-1.343-8-3V7z" />
+                  <path d="M4 12c0 1.657 3.582 3 8 3s8-1.343 8-3" />
+                </svg>
+              </div>
+              <h3 class="about-card-title">Universal Database Core</h3>
+              <p class="about-card-desc">
+                Connect seamlessly to 80+ relational, NoSQL, time-series, and cloud databases. No more switching between single-engine tools.
+              </p>
+            </div>
+
+            <!-- Pillar 2 -->
+            <div class="about-card fade-up-scroll">
+              <div class="about-icon-box green">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="M9 12l2 2 4-4" />
+                </svg>
+              </div>
+              <h3 class="about-card-title">100% Local, Private & Secure</h3>
+              <p class="about-card-desc">
+                Your data and credentials never leave your machine. Runs locally with SSH tunneling, SSL/TLS encryption, Kerberos, and SSO/SAML.
+              </p>
+            </div>
+
+            <!-- Pillar 3 -->
+            <div class="about-card fade-up-scroll">
+              <div class="about-icon-box cyan">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                </svg>
+              </div>
+              <h3 class="about-card-title">Open-Source Heritage</h3>
+              <p class="about-card-desc">
+                Rooted in the Apache 2.0 open-source ecosystem. Backed by a vibrant global community of contributors and transparent release cycles.
+              </p>
+            </div>
+
+            <!-- Pillar 4 -->
+            <div class="about-card fade-up-scroll">
+              <div class="about-icon-box yellow">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
+                </svg>
+              </div>
+              <h3 class="about-card-title">High-Performance Workflow</h3>
+              <p class="about-card-desc">
+                Context-aware SQL completion, visual ER diagram generators, explain plans, data exports (CSV, JSON, Excel), and schema comparisons.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interactive DBeaver Client Section (The WOW component) -->
+      <section id="demo" class="demo-section">
+        <div class="section-container">
+          <div class="section-header fade-up-scroll">
+            <h2 class="section-title">The Power of Universal Querying</h2>
+            <p class="section-subtitle">No context-switching, no database-specific tools. Query SQL and NoSQL databases side-by-side in a responsive, high-performance mock workspace.</p>
+          </div>
+
+          <div class="mock-client-window fade-up-scroll" id="mock-client">
+            <!-- Window Title Bar -->
+            <div class="window-titlebar">
+              <div class="window-controls">
+                <span class="control-dot close"></span>
+                <span class="control-dot minimize"></span>
+                <span class="control-dot expand"></span>
+              </div>
+              <div class="window-tab-active">
+                <span class="active-connection-pill" id="active-connection-badge">
+                  <span class="connection-status-dot active"></span>
+                  production-postgres-db
+                </span>
+              </div>
+              <div class="window-address">dbeaver://connections/active</div>
+            </div>
+
+            <!-- Workspace Body -->
+            <div class="window-workspace">
+              <!-- Left Sidebar: Connections Explorer -->
+              <aside class="workspace-sidebar" id="workspace-sidebar">
+                <div class="sidebar-header">
+                  <span class="sidebar-title">Database Navigator</span>
+                  <div class="sidebar-actions-icons">
+                    <button class="sidebar-btn" id="add-conn-btn" title="New Connection">+</button>
+                  </div>
+                </div>
+                
+                <!-- Search bar in sidebar -->
+                <div class="sidebar-search-container">
+                  <input type="text" id="sidebar-search-input" placeholder="Filter connections..." aria-label="Filter database connections" />
+                </div>
+
+                <ul class="connection-list" id="connection-list">
+                  <!-- PostgreSQL Connection -->
+                  <li class="connection-item active" data-db="postgres" tabindex="0">
+                    <svg class="db-icon postgres-icon" viewBox="0 0 24 24">
+                      <rect width="24" height="24" rx="4" fill="#336791" />
+                      <text x="5" y="17" fill="white" font-family="sans-serif" font-weight="bold" font-size="12">Pg</text>
+                    </svg>
+                    <div class="connection-meta">
+                      <span class="connection-name">production-postgres-db</span>
+                      <span class="connection-type">SQL • port 5432</span>
+                    </div>
+                  </li>
+                  <!-- MySQL Connection -->
+                  <li class="connection-item" data-db="mysql" tabindex="0">
+                    <svg class="db-icon mysql-icon" viewBox="0 0 24 24">
+                      <rect width="24" height="24" rx="4" fill="#00758F" />
+                      <text x="4" y="17" fill="white" font-family="sans-serif" font-weight="bold" font-size="12">My</text>
+                    </svg>
+                    <div class="connection-meta">
+                      <span class="connection-name">prod-mysql-store</span>
+                      <span class="connection-type">SQL • port 3306</span>
+                    </div>
+                  </li>
+                  <!-- MongoDB Connection -->
+                  <li class="connection-item" data-db="mongodb" tabindex="0">
+                    <svg class="db-icon mongodb-icon" viewBox="0 0 24 24">
+                      <rect width="24" height="24" rx="4" fill="#13AA52" />
+                      <text x="5" y="17" fill="white" font-family="sans-serif" font-weight="bold" font-size="12">Mg</text>
+                    </svg>
+                    <div class="connection-meta">
+                      <span class="connection-name">marketing-nosql-cluster</span>
+                      <span class="connection-type">NoSQL • MongoDB Atlas</span>
+                    </div>
+                  </li>
+                  <!-- Redis Connection -->
+                  <li class="connection-item" data-db="redis" tabindex="0">
+                    <svg class="db-icon redis-icon" viewBox="0 0 24 24">
+                      <rect width="24" height="24" rx="4" fill="#D82C20" />
+                      <text x="5" y="17" fill="white" font-family="sans-serif" font-weight="bold" font-size="12">Rd</text>
+                    </svg>
+                    <div class="connection-meta">
+                      <span class="connection-name">billing-redis-cache</span>
+                      <span class="connection-type">Key-Value • port 6379</span>
+                    </div>
+                  </li>
+                  <!-- SQLite Connection -->
+                  <li class="connection-item" data-db="sqlite" tabindex="0">
+                    <svg class="db-icon sqlite-icon" viewBox="0 0 24 24">
+                      <rect width="24" height="24" rx="4" fill="#003B57" />
+                      <text x="5" y="17" fill="white" font-family="sans-serif" font-weight="bold" font-size="12">Sq</text>
+                    </svg>
+                    <div class="connection-meta">
+                      <span class="connection-name">local-sqlite-cache</span>
+                      <span class="connection-type">Embedded • sqlite.db</span>
+                    </div>
+                  </li>
+                  <!-- Oracle Connection -->
+                  <li class="connection-item" data-db="oracle" tabindex="0">
+                    <svg class="db-icon oracle-icon" viewBox="0 0 24 24">
+                      <rect width="24" height="24" rx="4" fill="#F80000" />
+                      <text x="5" y="17" fill="white" font-family="sans-serif" font-weight="bold" font-size="12">Or</text>
+                    </svg>
+                    <div class="connection-meta">
+                      <span class="connection-name">corporate-oracle-warehouse</span>
+                      <span class="connection-type">SQL • port 1521</span>
+                    </div>
+                  </li>
+                </ul>
+              </aside>
+
+              <!-- Main Query & Output Panel -->
+              <main class="workspace-main">
+                <!-- Tabs and Toolbar -->
+                <div class="editor-header">
+                  <div class="editor-tabs" id="editor-tabs-container">
+                    <div class="editor-tab active" data-tab-id="tab-1" id="editor-filename">
+                      <span class="tab-title">weekly_aggregates.sql</span>
+                      <span class="tab-close" title="Close Tab">×</span>
+                    </div>
+                    <button class="add-tab-btn" id="add-script-tab-btn" title="New SQL/NoSQL Script File (+)">+</button>
+                  </div>
+                  <div class="editor-actions">
+                    <button class="action-btn btn-run" id="btn-run-query" title="Run Query (F5 or Ctrl+Enter)">
+                      <svg class="btn-icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <polygon points="5 3 19 12 5 21 5 3" />
+                      </svg>
+                      Run Query
+                    </button>
+                    <button class="action-btn btn-secondary" id="btn-format-query" title="Format Code">
+                      Format
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Editor Pane -->
+                <div class="editor-pane">
+                  <div class="line-numbers" id="editor-line-numbers">
+                    <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span>
+                  </div>
+                  <pre class="code-output" id="editor-code-container"><code class="language-sql" id="editor-code-content" contenteditable="true" spellcheck="false" autocomplete="off" autocapitalize="off">SELECT 
+  u.subscription_tier AS tier,
+  COUNT(u.id) AS active_users,
+  ROUND(AVG(p.amount), 2) AS avg_revenue_usd
+FROM users u
+LEFT JOIN payments p ON u.id = p.user_id
+WHERE u.status = 'active'
+GROUP BY tier;</code></pre>
+                  <!-- Glow element when running query -->
+                  <div class="editor-glow-line" id="editor-glow"></div>
+                </div>
+
+                <!-- Results Section -->
+                <div class="results-container">
+                  <div class="results-tabs-bar" id="results-tabs-bar">
+                    <div class="results-tab-btn active" data-target="data-grid">Data Grid</div>
+                    <div class="results-tab-btn" data-target="explain-plan">Explain Plan</div>
+                    <div class="results-tab-btn" data-target="er-diagram">ER Diagram</div>
+                    <div class="results-tab-btn" data-target="charts">Charts & Analytics</div>
+                  </div>
+
+                  <!-- Results Content Viewports -->
+                  <div class="results-viewport">
+                    <!-- Loading overlay -->
+                    <div class="loading-overlay" id="loading-overlay">
+                      <div class="spinner"></div>
+                      <span>Connecting & executing query...</span>
+                    </div>
+
+                    <!-- 1. Data Grid -->
+                    <div class="results-panel-content active" id="panel-data-grid">
+                      <!-- Filled dynamically by main.js -->
+                    </div>
+
+                    <!-- 2. Explain Plan -->
+                    <div class="results-panel-content" id="panel-explain-plan">
+                      <!-- Filled dynamically by main.js -->
+                    </div>
+
+                    <!-- 3. ER Diagram (SVG Layout representing dynamic diagrams) -->
+                    <div class="results-panel-content" id="panel-er-diagram">
+                      <!-- Filled dynamically by main.js -->
+                    </div>
+
+                    <!-- 4. Charts (DBeaver Pro Analytical Dashlet feature) -->
+                    <div class="results-panel-content" id="panel-charts">
+                      <!-- Filled dynamically by main.js -->
+                    </div>
+                  </div>
+
+                  <!-- Status Bar -->
+                  <div class="workspace-statusbar">
+                    <span class="status-message" id="status-message">Connected. Ready.</span>
+                    <span class="status-metrics" id="status-metrics">Query duration: -- | Rows: --</span>
+                  </div>
+                </div>
+              </main>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Features Highlights Grid Section -->
+      <section id="features" class="features-section">
+        <div class="section-container">
+          <div class="section-header fade-up-scroll">
+            <h2 class="section-title">Engineered for Devs, DBAs, and Analysts</h2>
+            <p class="section-subtitle">Why teams replace single-database tools with DBeaver for daily administration.</p>
+          </div>
+
+          <div class="features-grid">
+            <!-- Feature 1 -->
+            <div class="feature-card fade-up-scroll">
+              <div class="feature-icon-wrapper purple">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+              </div>
+              <h3 class="feature-title">Smart SQL Autocomplete</h3>
+              <p class="feature-description">
+                Write queries faster. Context-aware completions read database tables, schemas, columns, and foreign keys dynamically as you type.
+              </p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="feature-card fade-up-scroll">
+              <div class="feature-icon-wrapper cyan">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" />
+                  <polyline points="3.27 6.96 12 12.01 20.73 6.96" />
+                  <line x1="12" y1="22.08" x2="12" y2="12" />
+                </svg>
+              </div>
+              <h3 class="feature-title">Visual Schema Designer</h3>
+              <p class="feature-description">
+                Understand relationship structures at a glance. Auto-generate visual entity-relationship (ER) diagrams with standard connections, zoom, and exports.
+              </p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="feature-card fade-up-scroll">
+              <div class="feature-icon-wrapper green">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+                  <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                </svg>
+              </div>
+              <h3 class="feature-title">Secure Enterprise Tunnels</h3>
+              <p class="feature-description">
+                Connect safely to staging and production databases. Supports SSH tunnels, SSL, proxy tunnels, Kerberos, Active Directory, and Single Sign-On (SSO).
+              </p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="feature-card fade-up-scroll">
+              <div class="feature-icon-wrapper yellow">
+                <svg class="feature-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21.2 8.4l-2.6 2.6L13 5.4l2.6-2.6a1 1 0 0 1 1.4 0l4.2 4.2a1 1 0 0 1 0 1.4z" />
+                  <path d="M19 11L12 18H6v-6l7-7" />
+                  <line x1="2" y1="22" x2="22" y2="22" />
+                </svg>
+              </div>
+              <h3 class="feature-title">Robust Data Transfer</h3>
+              <p class="feature-description">
+                Import and export raw data with speed. Supports CSV, XML, JSON, Markdown, HTML, Excel spreadsheets, and direct table-to-table migrations.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Transparent Comparison: Free vs PRO (Honest copy) -->
+      <section id="pricing" class="pricing-section">
+        <div class="section-container">
+          <div class="section-header fade-up-scroll">
+            <h2 class="section-title">Transparent Editions</h2>
+            <p class="section-subtitle">DBeaver is built on an open-source core. Compare our Community and Commercial editions honestly to choose the right fit for your workflow.</p>
+          </div>
+
+          <div class="pricing-grid">
+            <!-- Community Edition -->
+            <div class="pricing-card community-card fade-up-scroll">
+              <div class="pricing-header">
+                <span class="edition-badge">Open Source</span>
+                <h3 class="edition-name">DBeaver Community</h3>
+                <p class="edition-description">For developers who want a powerful tool for standard SQL databases.</p>
+                <div class="price-val">
+                  <span class="currency">$</span>0<span class="period">/ forever</span>
+                </div>
+              </div>
+              <div class="pricing-body">
+                <ul class="features-list-pricing">
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    Supports PostgreSQL, MySQL, SQLite, MariaDB, SQL Server, Firebird
+                  </li>
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    Full SQL Query Editor with syntax highlighting & auto-complete
+                  </li>
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    Visual ER diagrams & schema browser
+                  </li>
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    Export to CSV, JSON, XML, HTML, Markdown
+                  </li>
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    Secure connections via SSH Tunneling
+                  </li>
+                  <li class="disabled">
+                    <svg class="bullet-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <line x1="18" y1="6" x2="6" y2="18" />
+                      <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                    NoSQL support (MongoDB, Redis, Cassandra, DynamoDB)
+                  </li>
+                  <li class="disabled">
+                    <svg class="bullet-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <line x1="18" y1="6" x2="6" y2="18" />
+                      <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                    Cloud explorers (AWS S3, Azure Blob, Google Drive)
+                  </li>
+                  <li class="disabled">
+                    <svg class="bullet-cross" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <line x1="18" y1="6" x2="6" y2="18" />
+                      <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                    Mock data generator & schema comparison utilities
+                  </li>
+                </ul>
+              </div>
+              <div class="pricing-footer">
+                <a href="#download" class="pricing-cta">Download Community</a>
+              </div>
+            </div>
+
+            <!-- PRO / Commercial Edition -->
+            <div class="pricing-card pro-card fade-up-scroll">
+              <div class="pricing-header">
+                <span class="edition-badge pro">Commercial</span>
+                <h3 class="edition-name">DBeaver PRO</h3>
+                <p class="edition-description">For teams and enterprises querying NoSQL, cloud warehouses, and requiring support.</p>
+                <div class="price-val">
+                  <span class="currency">$</span>25<span class="period">/ user / mo</span>
+                </div>
+              </div>
+              <div class="pricing-body">
+                <ul class="features-list-pricing">
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <strong>Everything in Community</strong>, plus:
+                  </li>
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <strong>NoSQL support:</strong> MongoDB, Redis, Cassandra, InfluxDB, DynamoDB
+                  </li>
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <strong>Cloud Integration:</strong> BigQuery, Snowflake, Redshift, Athena, Databricks
+                  </li>
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    Visual Query Builder for non-SQL users
+                  </li>
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    Mock Data Generator (generate 1M+ rows of synthetic data)
+                  </li>
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    Advanced schema comparison & synchronization tools
+                  </li>
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    SSO / SAML authentications (Okta, Azure AD, Ping)
+                  </li>
+                  <li>
+                    <svg class="bullet-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    Priority support SLA with DBeaver engineering team
+                  </li>
+                </ul>
+              </div>
+              <div class="pricing-footer">
+                <a href="https://dbeaver.com/buy/" target="_blank" rel="noopener noreferrer" class="pricing-cta pro-cta">Start 14-day Free Trial</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Download Matrix Section -->
+      <section id="download" class="download-section">
+        <div class="section-container">
+          <div class="download-card fade-up-scroll">
+            <h2 class="download-title">Download DBeaver</h2>
+            <p class="download-subtitle">Cross-platform installers compiled natively for your operating system.</p>
+            
+            <div class="download-grid">
+              <!-- Windows -->
+              <div class="download-platform-card">
+                <svg class="platform-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M0 3.449L9.75 2.1v9.45H0V3.449zM0 12.45h9.75v9.45L0 20.551v-8.1zM10.95 1.95L24 0v11.55H10.95V1.95zm0 10.5H24v11.55l-13.05-1.95V12.45z"/>
+                </svg>
+                <h3 class="platform-name">Windows</h3>
+                <div class="download-links">
+                  <a href="https://dbeaver.io/files/dbeaver-ce-latest-x86_64-setup.exe" class="download-link-btn">
+                    <span>Installer (exe)</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                  </a>
+                  <a href="https://dbeaver.io/files/dbeaver-ce-latest-win32.win32.x86_64.zip" class="download-link-btn secondary">
+                    <span>Portable (zip)</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- macOS -->
+              <div class="download-platform-card">
+                <svg class="platform-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12.2 2c-.3 0-.6.1-.8.2-.5.3-.8.8-.8 1.4 0 .9.8 1.7 1.8 1.7.2 0 .4 0 .6-.1.6-.3.9-.9.8-1.5-.1-.9-.8-1.7-1.6-1.7zm3.8 4.9c-.8 0-1.5.4-1.9.4-.4 0-1-.3-1.7-.3-1.6 0-3.1 1.2-3.1 3.8 0 2.5 1.7 6.1 3.2 6.1.4 0 1-.3 1.5-.3.5 0 .9.3 1.4.3 1.5 0 2.9-3.2 2.9-3.8-.1 0-1.5-.6-1.5-2.2 0-1.4.9-2.2 1-2.2-.7-1-1.8-1.1-1.8-1.1z"/>
+                </svg>
+                <h3 class="platform-name">macOS</h3>
+                <div class="download-links">
+                  <a href="https://dbeaver.io/files/dbeaver-ce-latest-macos-aarch64.dmg" class="download-link-btn">
+                    <span>Apple Silicon (dmg)</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                  </a>
+                  <a href="https://dbeaver.io/files/dbeaver-ce-latest-macos-x86_64.dmg" class="download-link-btn secondary">
+                    <span>Intel Chip (dmg)</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Linux -->
+              <div class="download-platform-card">
+                <svg class="platform-icon" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-6h2v6zm0-8h-2V7h2v2z"/>
+                </svg>
+                <h3 class="platform-name">Linux</h3>
+                <div class="download-links">
+                  <a href="https://dbeaver.io/files/dbeaver-ce_latest_amd64.deb" class="download-link-btn">
+                    <span>Debian / Ubuntu (deb)</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                  </a>
+                  <a href="https://dbeaver.io/files/dbeaver-ce-latest-stable.x86_64.rpm" class="download-link-btn secondary">
+                    <span>RedHat / Fedora (rpm)</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+            
+            <div class="download-notes">
+              <p>DBeaver is an open-source project licensed under the Apache License 2.0. Looking for older releases? View the <a href="https://github.com/dbeaver/dbeaver/releases" target="_blank" rel="noopener noreferrer">Release Archive</a>.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer-section">
+        <div class="footer-container">
+          <div class="footer-brand">
+            <span class="logo-text">dbeaver<span class="logo-dot">.</span></span>
+            <p class="footer-tagline">Connecting teams to their data with confidence.</p>
+            <div class="footer-social-links">
+              <a href="https://twitter.com/dbeaver_news" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="Twitter / X" aria-label="DBeaver Twitter / X">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="social-svg-icon">
+                  <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+                </svg>
+              </a>
+              <a href="https://www.facebook.com/dbeaver.io" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="Facebook" aria-label="DBeaver Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="social-svg-icon">
+                  <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                </svg>
+              </a>
+              <a href="https://github.com/dbeaver/dbeaver" target="_blank" rel="noopener noreferrer" class="footer-social-btn" title="GitHub" aria-label="DBeaver GitHub">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="social-svg-icon">
+                  <path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-grid-links">
+            <div class="footer-col">
+              <h4>Software</h4>
+              <a href="#home">Home</a>
+              <a href="#about">About DBeaver</a>
+              <a href="#features">Features</a>
+              <a href="#demo">Interactive Client</a>
+              <a href="#pricing">Commercial Editions</a>
+              <a href="#download">Downloads</a>
+            </div>
+            <div class="footer-col">
+              <h4>Community</h4>
+              <a href="https://github.com/dbeaver/dbeaver" target="_blank" rel="noopener noreferrer">GitHub Project</a>
+              <a href="https://twitter.com/dbeaver_news" target="_blank" rel="noopener noreferrer">Twitter / X Updates</a>
+              <a href="https://www.facebook.com/dbeaver.io" target="_blank" rel="noopener noreferrer">Facebook Page</a>
+              <a href="https://github.com/dbeaver/dbeaver/issues" target="_blank" rel="noopener noreferrer">Issue Tracker</a>
+              <a href="https://github.com/dbeaver/dbeaver/discussions" target="_blank" rel="noopener noreferrer">Discussions</a>
+            </div>
+            <div class="footer-col">
+              <h4>Resources</h4>
+              <a href="https://dbeaver.io/docs/" target="_blank" rel="noopener noreferrer">Documentation</a>
+              <a href="https://dbeaver.io/wiki/" target="_blank" rel="noopener noreferrer">Wiki Guide</a>
+              <a href="https://dbeaver.com/privacy/" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p>&copy; 2026 DBeaver Corp. Redesigned with premium quality. DBeaver and the DBeaver logo are registered trademarks of DBeaver Corp. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- New Connection & Script Wizard Modal -->
+    <div class="modal-overlay" id="connection-modal" aria-hidden="true">
+      <div class="modal-card" role="dialog" aria-labelledby="modal-title">
+        <div class="modal-header">
+          <div class="modal-title-group">
+            <div class="modal-icon-badge">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <path d="M12 5v14M5 12h14"/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="modal-title" id="modal-title">New Database Connection & Script</h3>
+              <p class="modal-subtitle">Connect to SQL or NoSQL engines & generate a ready-to-run sample query</p>
+            </div>
+          </div>
+          <button class="modal-close-btn" id="modal-close-btn" aria-label="Close modal">×</button>
+        </div>
+
+        <form id="new-connection-form" class="modal-form">
+          <!-- 1. Database Driver Selector -->
+          <div class="form-group">
+            <label class="form-label">1. Choose Database Engine</label>
+            <div class="db-type-grid" id="db-type-selector">
+              <label class="db-type-card active" data-engine="postgres">
+                <input type="radio" name="db_engine" value="postgres" checked />
+                <span class="engine-badge pg">Pg</span>
+                <span class="engine-info">
+                  <strong class="engine-name">PostgreSQL</strong>
+                  <small class="engine-desc">SQL • 5432</small>
+                </span>
+              </label>
+              <label class="db-type-card" data-engine="mysql">
+                <input type="radio" name="db_engine" value="mysql" />
+                <span class="engine-badge my">My</span>
+                <span class="engine-info">
+                  <strong class="engine-name">MySQL</strong>
+                  <small class="engine-desc">SQL • 3306</small>
+                </span>
+              </label>
+              <label class="db-type-card" data-engine="mongodb">
+                <input type="radio" name="db_engine" value="mongodb" />
+                <span class="engine-badge mg">Mg</span>
+                <span class="engine-info">
+                  <strong class="engine-name">MongoDB</strong>
+                  <small class="engine-desc">NoSQL • 27017</small>
+                </span>
+              </label>
+              <label class="db-type-card" data-engine="redis">
+                <input type="radio" name="db_engine" value="redis" />
+                <span class="engine-badge rd">Rd</span>
+                <span class="engine-info">
+                  <strong class="engine-name">Redis</strong>
+                  <small class="engine-desc">Key-Value • 6379</small>
+                </span>
+              </label>
+              <label class="db-type-card" data-engine="sqlite">
+                <input type="radio" name="db_engine" value="sqlite" />
+                <span class="engine-badge sq">Sq</span>
+                <span class="engine-info">
+                  <strong class="engine-name">SQLite</strong>
+                  <small class="engine-desc">Embedded • .db</small>
+                </span>
+              </label>
+              <label class="db-type-card" data-engine="oracle">
+                <input type="radio" name="db_engine" value="oracle" />
+                <span class="engine-badge or">Or</span>
+                <span class="engine-info">
+                  <strong class="engine-name">Oracle</strong>
+                  <small class="engine-desc">SQL • 1521</small>
+                </span>
+              </label>
+              <label class="db-type-card" data-engine="duckdb">
+                <input type="radio" name="db_engine" value="duckdb" />
+                <span class="engine-badge dk">Dk</span>
+                <span class="engine-info">
+                  <strong class="engine-name">DuckDB</strong>
+                  <small class="engine-desc">OLAP • In-Memory</small>
+                </span>
+              </label>
+              <label class="db-type-card" data-engine="clickhouse">
+                <input type="radio" name="db_engine" value="clickhouse" />
+                <span class="engine-badge ch">Ch</span>
+                <span class="engine-info">
+                  <strong class="engine-name">ClickHouse</strong>
+                  <small class="engine-desc">Columnar • 8123</small>
+                </span>
+              </label>
+            </div>
+          </div>
+
+          <!-- 2. Connection Settings -->
+          <div class="form-group">
+            <label class="form-label">2. Connection Details</label>
+            <div class="form-row">
+              <div class="form-col flex-2">
+                <label class="form-sublabel" for="conn-name-input">Connection Name</label>
+                <input type="text" id="conn-name-input" class="form-input" value="analytics-postgres-replica" required />
+              </div>
+              <div class="form-col flex-1">
+                <label class="form-sublabel" for="conn-port-input">Port / Protocol</label>
+                <input type="text" id="conn-port-input" class="form-input" value="5432" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-col flex-2">
+                <label class="form-sublabel" for="conn-host-input">Host / Server URL</label>
+                <input type="text" id="conn-host-input" class="form-input" value="localhost" required />
+              </div>
+              <div class="form-col flex-1">
+                <label class="form-sublabel" for="conn-database-input">Database / Schema</label>
+                <input type="text" id="conn-database-input" class="form-input" value="analytics_db" required />
+              </div>
+            </div>
+          </div>
+
+          <!-- 3. Sample Script Template Chooser -->
+          <div class="form-group">
+            <label class="form-label" for="conn-template-select">3. Select Sample Query / Script Template</label>
+            <div class="select-wrapper">
+              <select id="conn-template-select" class="form-select">
+                <!-- Dynamically populated in JavaScript -->
+              </select>
+            </div>
+          </div>
+
+          <!-- 4. Test Connection Result Banner -->
+          <div class="test-conn-result" id="test-conn-result"></div>
+
+          <!-- 5. Actions -->
+          <div class="modal-actions">
+            <button type="button" class="btn-test-conn" id="btn-test-conn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="test-icon">
+                <path d="M22 12A10 10 0 0 0 12 2v10z"/>
+              </svg>
+              <span>Test Connection</span>
+            </button>
+            <div class="modal-primary-actions">
+              <button type="button" class="btn-modal-cancel" id="btn-modal-cancel">Cancel</button>
+              <button type="submit" class="btn-modal-submit" id="btn-modal-submit">Create & Open File</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Main Module Entry -->
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
